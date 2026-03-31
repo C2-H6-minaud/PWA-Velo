@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CycloStats Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Cyclo<span>Stats</span></h1>
+        </header>
+
+        <main id="tracker">
+            <div class="main-display">
+                <div class="label">VITESSE</div>
+                <div id="speed">0.0</div>
+                <div class="unit">km/h</div>
+            </div>
+
+            <div class="secondary-stats">
+                <div class="stat-box">
+                    <span class="val" id="climb">0</span>
+                    <span class="lab">D+ (m)</span>
+                </div>
+                <div class="stat-box">
+                    <span class="val" id="dist">0.0</span>
+                    <span class="lab">Dist (km)</span>
+                </div>
+            </div>
+
+            <div id="timer">00:00:00</div>
+
+            <div class="controls">
+                <button id="btn-start">DÉMARRER</button>
+                <button id="btn-stop" class="hidden">TERMINER</button>
+            </div>
+        </main>
+
+        <section id="history-section">
+            <h3>Historique des sorties</h3>
+            <div id="history-list">
+                </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

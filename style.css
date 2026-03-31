@@ -1,0 +1,100 @@
+:root {
+    --primary: #00f2fe;
+    --secondary: #4facfe;
+    --accent: #00e676;
+    --danger: #ff5252;
+    --bg: #0f172a;
+    --card: #1e293b;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+header h1 {
+    text-align: center;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+header h1 span { font-weight: 800; color: var(--primary); }
+
+.main-display {
+    background: var(--card);
+    border-radius: 30px;
+    padding: 40px 20px;
+    margin: 20px 0;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.main-display .label { font-size: 0.9rem; color: #94a3b8; }
+#speed { font-size: 6rem; font-weight: 900; line-height: 1; margin: 10px 0; color: var(--accent); }
+
+.secondary-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-box {
+    background: var(--card);
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.stat-box .val { display: block; font-size: 1.5rem; font-weight: bold; }
+.stat-box .lab { font-size: 0.8rem; color: #94a3b8; }
+
+#timer {
+    font-family: monospace;
+    font-size: 2.5rem;
+    text-align: center;
+    margin: 20px 0;
+    color: #f8fafc;
+}
+
+.controls button {
+    width: 100%;
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#btn-start { background: linear-gradient(135deg, var(--primary), var(--secondary)); }
+#btn-stop { background: var(--danger); }
+button:active { transform: scale(0.98); }
+
+.hidden { display: none; }
+
+/* Styles Historique */
+#history-section { margin-top: 40px; }
+.history-item {
+    background: var(--card);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+    border-left: 5px solid var(--primary);
+}
+
+.h-date { font-size: 0.8rem; color: #94a3b8; margin-bottom: 5px; }
+.h-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5px; font-size: 0.9rem; }
+.h-grid b { color: var(--primary); }
